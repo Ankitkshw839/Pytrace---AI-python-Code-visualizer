@@ -1,0 +1,5 @@
+{
+  "name": "PyTrace",
+  "description": "A bold, AI-powered Python code execution visualizer that traces code execution line-by-line using Gemini.",
+  "requestFramePermissions": []
+}
